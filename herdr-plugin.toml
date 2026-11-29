@@ -6,13 +6,13 @@ description = "Move the current tab to another workspace"
 platforms = ["linux", "macos"]
 
 [[actions]]
-id = "shatteredeagle.move-tab"
+id = "move"
 title = "Move tab to workspace"
 contexts = ["tab", "pane"]
 command = ["sh", "launch.sh"]
 
 [[panes]]
-id = "shatteredeagle.move-tab"
+id = "picker"
 title = "Move tab to workspace"
 placement = "popup"
 width = "60%"
